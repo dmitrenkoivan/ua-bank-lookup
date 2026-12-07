@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ua-bank-lookup"
+version = "0.1.0"
+description = "Zero-dependency Python lookup for Ukrainian banks via NBU bank.gov.ua"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+ua-bank-lookup = "ua_bank_lookup.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
