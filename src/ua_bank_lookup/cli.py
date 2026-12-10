@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/ua-bank-lookup)
+# SPDX-License-Identifier: Apache-2.0
 """CLI for live Ukrainian bank lookup via NBU bank.gov.ua."""
 
 from __future__ import annotations

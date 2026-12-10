@@ -35,7 +35,7 @@ python3 -m unittest discover -s tests -v
 
 ## License & Legal Notice
 
-- **Code License:** Released under the [MIT License](./LICENSE).
+- **Code License:** Released under the [Apache-2.0 License](./LICENSE) (see [NOTICE](./NOTICE) for required attribution to Ivan Dmytrenko and this repository).
 - **Data Source:** Bank directory records are queried live from the [National Bank of Ukraine Open Data API](https://bank.gov.ua/en/about/open-data) (`bank.gov.ua`). No NBU database is stored or redistributed in this repository.
 - **Disclaimer:** Provided for engineering and operational reference only; verify critical payment or regulatory decisions against official NBU publications.
 

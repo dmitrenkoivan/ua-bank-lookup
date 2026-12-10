@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/ua-bank-lookup)
+# SPDX-License-Identifier: Apache-2.0
 """Entry point for `python -m ua_bank_lookup`."""
 
 import sys
