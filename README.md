@@ -27,6 +27,18 @@ PYTHONPATH=src python3 -m ua_bank_lookup --edrpou 14360570
 PYTHONPATH=src python3 -m ua_bank_lookup --name "Ukrexim" --json
 ```
 
+### Use as a Python library
+
+```python
+from ua_bank_lookup import lookup_by_iban, lookup_by_mfo, lookup_by_edrpou
+
+res = lookup_by_iban("UA213223130000026007233566001")
+print(res["mfo"], res["matches"][0]["name_en"])
+
+by_mfo = lookup_by_mfo("305299")
+by_edrpou = lookup_by_edrpou("14360570")
+```
+
 ### Run Tests
 
 ```bash
